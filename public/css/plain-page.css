@@ -1,0 +1,19 @@
+/* RESET ALL GLOBAL LAYOUT EFFECTS */
+body {
+    background: #fffaf0 !important;
+}
+
+/* disable home layout containers */
+.main-content,
+.center-section,
+.left-section,
+.right-section {
+    all: unset;
+}
+
+/* ensure form page is clean */
+.page-plain {
+    all: unset;
+    display: block;
+    padding: 40px 0;
+}

@@ -1,0 +1,228 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #fff;
+  color: #333;
+}
+
+/* =========================
+   HEADER & LAYOUT
+========================= */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: orange;
+  color: white;
+  padding: 10px 20px;
+  flex-wrap: wrap;
+}
+
+.header-images {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+.img-box {
+  text-align: center;
+}
+
+.img-box img {
+  width: 80px;
+  height: 80px;
+  border-radius: 8px;
+  border: 2px solid white;
+  transition: transform 0.3s ease;
+}
+
+.img-box img:hover {
+  transform: scale(1.1);
+}
+
+.img-box p {
+  margin-top: 5px;
+  font-weight: bold;
+  color: white;
+}
+
+.header-text {
+  text-align: center;
+  flex: 1;
+}
+
+.header-text h1 {
+  font-size: 32px;
+  margin: 5px 0;
+}
+
+.header-text h3 {
+  font-size: 16px;
+  margin: 0;
+}
+
+.logo-box img {
+  width: 90px;
+  border-radius: 10px;
+  background-color: white;
+  padding: 5px;
+  border: 2px solid white;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+.navbar {
+  background-color: #585857;
+  text-align: center;
+  padding: 10px;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin: 0 10px;
+}
+
+.navbar a:hover {
+  text-decoration: underline;
+}
+
+/* =========================
+   MAIN CONTENT
+========================= */
+.main-content {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 5px;
+}
+
+.left-section,
+.center-section,
+.right-section {
+  padding: 10px;
+}
+
+.left-section {
+  flex: 1;
+}
+
+.center-section {
+  flex: 2;
+}
+
+.right-section {
+  flex: 1;
+}
+
+/* =========================
+   FOOTER
+========================= */
+.footer {
+  background-color: green;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
+
+/* =========================
+   AUTH (LOGIN / REGISTER)
+========================= */
+.auth-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 0;
+}
+
+.auth-card {
+  width: 360px;
+  background: #ffa50061;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(181, 124, 37, 0.3);
+}
+
+.auth-card h3 {
+  text-align: center;
+  color: #8a5a00;
+}
+
+.auth-card label {
+  font-weight: bold;
+}
+
+.auth-card input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0 15px;
+  border-radius: 6px;
+  border: 1px solid #cfa75a;
+}
+
+.auth-card button {
+  width: 100%;
+  padding: 10px;
+  background: #b57c25;
+  color: white;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+
+/* =========================
+   FORM PAGE
+========================= */
+.container_fome {
+  width: 420px;
+  margin: 40px auto;
+  background: #ffa50061;
+  padding: 30px 40px;
+  border-radius: 12px 10%;
+}
+
+.container_fome label {
+  font-weight: 600;
+}
+
+.container_fome input,
+.container_fome select {
+  padding: 9px 12px;
+  border-radius: 16px;
+  border: 1px solid #a56f3d47;
+}
+
+/* =========================
+   CALCULATOR
+========================= */
+.container.calc {
+  width: 330px;
+  margin: 40px auto;
+  background: #fbf3e6;
+  padding: 22px;
+  border-radius: 20px;
+}
+
+.keys {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.keys button {
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+  }
+
+  .main-content {
+    flex-direction: column;
+  }
+}

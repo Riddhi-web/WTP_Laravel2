@@ -1,0 +1,99 @@
+/* Background */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Calculator card */
+.container.calc {
+  width: 330px;
+  margin: 40px auto;
+  background: #fbf3e6;
+  padding: 22px;
+  border-radius: 20px;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.25);
+}
+
+/* Title */
+.container.calc h2 {
+  text-align: center;
+  color: #6b6b6b;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+/* Display */
+.container.calc input[type="text"] {
+  width: 100%;
+  height: 48px;
+  font-size: 22px;
+  text-align: right;
+  padding: 3px;
+  border-radius: 12px;
+  border: 1px solid #d6c7a1;
+  background: #ffffff;
+  margin-bottom: 18px;
+  color: #683b0d;
+}
+
+/* Grid */
+.keys {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-auto-rows: 48px;
+  gap: 12px;
+}
+
+/* Buttons */
+.keys button {
+  font-size: 16px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  background: #f1f1f1;
+  color: #333;
+  box-shadow: 0 3px 0 rgba(0, 0, 0, 0.12);
+  transition: 0.15s;
+}
+
+.keys button:active {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 rgba(0, 0, 0, 0.15);
+}
+
+/* C */
+.keys button:nth-child(1) {
+  background: #d32f2f;
+  color: #fff;
+}
+
+/* Back */
+.keys button:nth-child(2) {
+  background: #eeeeee;
+}
+
+/* Operators */
+.keys button:nth-child(3),
+.keys button:nth-child(4),
+.keys button:nth-child(8),
+.keys button:nth-child(12),
+.keys button:nth-child(16) {
+  background: #f9a825;
+  color: #fff;
+}
+
+/* Equal */
+.keys .equal {
+  background: #388e3c;
+  color: white;
+  grid-row: span 2;
+}
+
+/* Zero */
+.keys button:nth-last-child(2) {
+  grid-column: span 2;
+}
+
+/* Hover */
+.keys button:hover {
+  opacity: 0.9;
+}

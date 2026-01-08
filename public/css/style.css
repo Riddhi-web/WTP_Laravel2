@@ -1,0 +1,192 @@
+/* General Page Setup */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #fff;
+  color: #333;
+}
+
+/* HEADER SECTION */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: orange;
+  color: white;
+  padding: 10px 20px;
+  flex-wrap: wrap;
+}
+
+/* Image Box */
+.header-images {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+/* College Logo Styling */
+.logo-box {
+  text-align: right;
+}
+
+.logo-box img {
+  width: 90px;
+  height: auto;
+  border-radius: 10px;
+  background-color: white;
+  padding: 5px;
+  border: 2px solid white;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.3);
+}
+
+
+.img-box {
+  text-align: center;
+}
+
+.img-box img {
+  width: 80px;
+  height: 80px;
+  border-radius: 8px;
+  border: 2px solid white;
+  transition: transform 0.3s ease;
+}
+
+.img-box img:hover {
+  transform: scale(1.1);
+}
+
+.img-box p {
+  margin-top: 5px;
+  font-weight: bold;
+  color: white;
+}
+
+/* Header Text */
+.header-text {
+  text-align: center;
+  flex: 1;
+}
+
+.header-text h1 {
+  font-size: 32px;
+  /* smaller header */
+  margin: 5px 0;
+}
+
+.header-text h3 {
+  font-size: 16px;
+  margin: 0;
+}
+
+/* NAVBAR */
+.navbar {
+  background-color: #585857;
+  text-align: center;
+  padding: 10px;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin: 0 10px;
+}
+
+.navbar a:hover {
+  text-decoration: underline;
+}
+
+/* MAIN CONTENT */
+.main-content {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 5px;
+}
+
+.left-section,
+.center-section,
+.right-section {
+  padding: 10px;
+}
+
+.left-section {
+  flex: 1;
+  min-width: 200px;
+}
+
+.center-section {
+  flex: 2;
+  min-width: 300px;
+}
+
+.right-section {
+  flex: 1;
+  min-width: 200px;
+}
+
+/* Form Styling */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+  width: 100%;
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+input[type="submit"] {
+  background-color: #b57c25;
+  color: white;
+  border: none;
+  padding: 8px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+input[type="submit"]:hover {
+  background-color: darkorange;
+}
+
+/* FOOTER */
+.footer {
+  background-color: green;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .main-content {
+    flex-direction: column;
+  }
+
+  .header-text h1 {
+    font-size: 24px;
+  }
+
+  .header-images img {
+    width: 60px;
+    height: 60px;
+  }
+}
+
+.container_fomr {
+  width: 400px;
+  height: 400px;
+}
+.img-box.disabled {
+  opacity: 0.4;
+  pointer-events: none;
+}
